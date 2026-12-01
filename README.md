@@ -81,7 +81,7 @@ The repository also includes supporting documentation:
 
 **Priyanshu**
 
-GitHub: [Priyanshu-code-stack](https://github.com/Priy anshu-code-stack)
+GitHub: [Priyanshu-code-stack](https://github.com/Priyanshu-code-stack)
 
 ---
 
