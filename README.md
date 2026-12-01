@@ -38,7 +38,7 @@ The application provides an organized way to maintain student information, recor
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Priy anshu-code-stack/Smart-Curriculum-Activity-Attendance-App.git
+git clone https://github.com/Priyanshu-code-stack/Smart-Curriculum-Activity-Attendance-App.git
 ```
 
 ### 2. Open the application folder
