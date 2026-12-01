@@ -8,6 +8,16 @@ The **Smart Curriculum Activity & Attendance App** is designed to simplify the m
 
 The application provides an organized way to maintain student information, record daily attendance, manage curriculum activities, and generate student-wise attendance reports.
 
+
+## 🌐 Live Demo
+
+The application is successfully deployed and available online.
+
+**Live Website:**  
+[Smart Curriculum Activity & Attendance App](https://smart-curriculum-attendance-app-1-ndb7.onrender.com/)
+
+
+
 ## 🛠️ Technology Stack
 
 | Component | Technology |
