@@ -18,6 +18,15 @@ The application is successfully deployed and available online.
 
 
 
+## 📸 Application Screenshots
+
+### Dashboard
+
+<img width="1520" height="862" alt="Screenshot 2026-12-01 141840" src="https://github.com/user-attachments/assets/f9dc752e-8480-425f-980b-fda3841cd7a4" />
+
+
+
+
 ## 🛠️ Technology Stack
 
 | Component | Technology |
